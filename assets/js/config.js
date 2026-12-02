@@ -224,6 +224,31 @@ window.MDT_CONFIG = {
         eula: "apps/bullet-curve/eula.html",
         support: "apps/bullet-curve/support.html"
       }
+    },
+    {
+      slug: "ogretmen-paneli",
+      name: "Öğretmen Paneli",
+      storeName: "Öğretmen Paneli",
+      category: "Education",
+      platforms: "iPhone · Android",
+      description:
+        "The digital assistant for private tutors. Manage students, parents, the lesson calendar, attendance, homework, payments and lesson packages from one app. Available in Turkish and six more languages.",
+      icon: "assets/img/icons/ogretmen-paneli.png",
+      screenshots: [
+        "assets/img/screens/ogretmen-paneli-1.jpg",
+        "assets/img/screens/ogretmen-paneli-2.jpg",
+        "assets/img/screens/ogretmen-paneli-3.jpg"
+      ],
+      email: "mdtsoftware21@gmail.com",
+      stores: {
+        appStore: { status: "available", url: "https://apps.apple.com/tr/app/id6838086707", verified: "2026-12-02" },
+        googlePlay: { status: "available", url: "https://play.google.com/store/apps/details?id=com.mdteymur.ogretmenpaneli", verified: "2026-12-02" }
+      },
+      pages: {
+        privacy: "ogretmen-paneli/privacy.html",
+        eula: "ogretmen-paneli/terms.html",
+        support: "ogretmen-paneli/support.html"
+      }
     }
   ]
 };
