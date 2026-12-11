@@ -72,10 +72,11 @@
 
 <h3>Information you add</h3>
 <ul>
-  <li><strong>Profile:</strong> display name, username and bio. They are visible to other users. Your profile photo is stored only on your device.</li>
+  <li><strong>Profile:</strong> display name, username and bio. They are visible to other users. If you add a <strong>profile photo</strong>, it is uploaded to our server and shown to other users next to your name; it is deleted when you delete your account.</li>
   <li><strong>Songs you leave (pins):</strong> the song, place name, map coordinates you choose, an optional note, the pin type and its timing or distance settings. <strong>Open</strong> and <strong>timed</strong> pins are stored on our server and shown to other users; if you turn off "show my name", your name is not shown on the pin card. <strong>Hidden</strong> pins never leave your device.</li>
   <li><strong>Routes:</strong> routes you create are stored on our server and can be seen by others.</li>
   <li><strong>Activity:</strong> likes, follows, listening counts, reports you send and users you block. Notifications about likes, follows and new routes are generated from this activity.</li>
+  <li><strong>Push notifications:</strong> if you allow notifications, Apple gives the app a device token. We store it with your account so we can send you alerts (likes, follows, new routes, songs sent to you) through Apple Push Notification service. You can turn notifications off in iOS Settings, and the token is deleted with your account.</li>
   <li><strong>Messages:</strong> songs you send to a friend through the app are stored on our server so your friend can receive them.</li>
 </ul>
 
@@ -83,7 +84,7 @@
 <p>With your permission, the app uses your location <strong>while you use it</strong> to show nearby songs, measure distance, open songs that unlock when you get close, and play route songs as you arrive. Your live location is processed on your device and is <strong>not</strong> sent to our server or stored there. The only coordinates stored on our server are the ones of the pins you choose to leave.</p>
 
 <h3>Camera and photos</h3>
-<p>The camera is used to look at a place and find songs left there. Photos are processed on your device and are not uploaded. A photo you pick as a profile picture stays on your device. Saving a share video to Photos happens only when you ask for it.</p>
+<p>The camera is used to look at a place and find songs left there. Photos are processed on your device. The only photo we upload is the one you choose as your profile picture. Saving a share video to Photos happens only when you ask for it.</p>
 
 <h3>Music services</h3>
 <p>To search and play songs the app uses the <strong>iTunes Search API</strong> (30-second previews), <strong>Apple Music</strong> (MusicKit, if you allow it) and <strong>Spotify</strong> (if you connect it). Search words you type and song identifiers are sent to these services. We do not host or copy music. Your Spotify sign-in token is kept on your device.</p>
@@ -136,10 +137,11 @@
 
 <h3>Senin eklediğin bilgiler</h3>
 <ul>
-  <li><strong>Profil:</strong> görünen ad, kullanıcı adı ve biyografi. Diğer kullanıcılar görebilir. Profil fotoğrafın yalnızca cihazında saklanır.</li>
+  <li><strong>Profil:</strong> görünen ad, kullanıcı adı ve biyografi. Diğer kullanıcılar görebilir. <strong>Profil fotoğrafı</strong> eklersen sunucumuza yüklenir ve adının yanında diğer kullanıcılara gösterilir; hesabını silince silinir.</li>
   <li><strong>Bıraktığın şarkılar (pin'ler):</strong> şarkı, mekân adı, seçtiğin harita koordinatları, isteğe bağlı not, pin türü ve zaman ya da mesafe ayarları. <strong>Açık</strong> ve <strong>zamanlı</strong> pin'ler sunucumuzda saklanır ve diğer kullanıcılara gösterilir; "adım görünsün"ü kapatırsan adın pin kartında görünmez. <strong>Gizli</strong> pin'ler cihazından hiç çıkmaz.</li>
   <li><strong>Rotalar:</strong> oluşturduğun rotalar sunucumuzda saklanır ve başkaları görebilir.</li>
   <li><strong>Etkinlik:</strong> beğeniler, takipler, dinlenme sayıları, gönderdiğin şikâyetler ve engellediğin kullanıcılar. Beğeni, takip ve yeni rota bildirimleri bu etkinlikten üretilir.</li>
+  <li><strong>Push bildirimleri:</strong> bildirimlere izin verirsen Apple uygulamaya bir cihaz anahtarı verir. Bunu, Apple Push Notification service üzerinden sana uyarı (beğeni, takip, yeni rota, sana gönderilen şarkı) gönderebilmek için hesabınla birlikte saklarız. Bildirimleri iOS Ayarlar'dan kapatabilirsin; anahtar hesabınla birlikte silinir.</li>
   <li><strong>Mesajlar:</strong> uygulama üzerinden arkadaşına gönderdiğin şarkılar, arkadaşın alabilsin diye sunucumuzda saklanır.</li>
 </ul>
 
@@ -147,7 +149,7 @@
 <p>İzin verirsen uygulama konumunu <strong>yalnızca kullanırken</strong> yakındaki şarkıları göstermek, mesafeyi ölçmek, yaklaşınca açılan şarkıları açmak ve rotadaki şarkıları varışta çalmak için kullanır. Anlık konumun cihazında işlenir; sunucumuza <strong>gönderilmez</strong> ve orada saklanmaz. Sunucuda saklanan tek koordinatlar, bırakmayı seçtiğin pin'lerinkidir.</p>
 
 <h3>Kamera ve fotoğraflar</h3>
-<p>Kamera, bir yere bakıp orada bırakılmış şarkıları bulmak için kullanılır. Fotoğraflar cihazında işlenir, yüklenmez. Profil resmi olarak seçtiğin fotoğraf cihazında kalır. Paylaşım videosunu Fotoğraflar'a kaydetme yalnızca sen istediğinde olur.</p>
+<p>Kamera, bir yere bakıp orada bırakılmış şarkıları bulmak için kullanılır. Fotoğraflar cihazında işlenir. Yüklediğimiz tek fotoğraf, profil resmi olarak seçtiğindir. Paylaşım videosunu Fotoğraflar'a kaydetme yalnızca sen istediğinde olur.</p>
 
 <h3>Müzik servisleri</h3>
 <p>Şarkı aramak ve çalmak için <strong>iTunes Search API</strong> (30 saniyelik önizleme), <strong>Apple Music</strong> (MusicKit, izin verirsen) ve <strong>Spotify</strong> (bağlarsan) kullanılır. Yazdığın arama sözcükleri ve şarkı kimlikleri bu servislere gönderilir. Müziği biz barındırmayız ya da kopyalamayız. Spotify giriş anahtarın cihazında tutulur.</p>
