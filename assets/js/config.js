@@ -249,6 +249,27 @@ window.MDT_CONFIG = {
         eula: "ogretmen-paneli/terms.html",
         support: "ogretmen-paneli/support.html"
       }
+    },
+    {
+      slug: "safecircle",
+      name: "SafeCircle: Family Care",
+      storeName: "SafeCircle: Family Care",
+      category: "Lifestyle",
+      platforms: "iPhone · Apple Watch",
+      description:
+        "Keep your family circle connected. Share location with people you trust, get safe-zone and SOS alerts, and look after older relatives with Apple Watch health readings. Not an emergency service.",
+      icon: "assets/img/icons/safecircle.png",
+      screenshots: [],
+      email: "mdtsoftware21@gmail.com",
+      stores: {
+        appStore: { status: "coming-soon", url: "" },
+        googlePlay: { status: "unavailable", url: "" }
+      },
+      pages: {
+        privacy: "apps/safecircle/privacy.html",
+        eula: "apps/safecircle/terms.html",
+        support: "apps/safecircle/support.html"
+      }
     }
   ]
 };
