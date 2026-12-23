@@ -226,6 +226,29 @@ window.MDT_CONFIG = {
       }
     },
     {
+      slug: "noir-rescue",
+      name: "Noir Rescue",
+      altName: "Noir Kurtuluş",
+      storeName: "Noir Rescue: Shooter",
+      category: "Action game",
+      platforms: "iPhone · iPad",
+      description:
+        "A dark action game: 70 missions across ten towers, bullets that bend around corners, stealth in light and shadow, and a zombie night to survive. Not made for children.",
+      icon: "assets/img/icons/noir-rescue.png",
+      // Landscape screenshots are shown on apps/noir-rescue/index.html.
+      screenshots: [],
+      email: "mdtsoftware21@gmail.com",
+      stores: {
+        appStore: { status: "coming-soon", url: "" },
+        googlePlay: { status: "unavailable", url: "" }
+      },
+      pages: {
+        privacy: "apps/noir-rescue/privacy.html",
+        eula: "apps/noir-rescue/eula.html",
+        support: "apps/noir-rescue/support.html"
+      }
+    },
+    {
       slug: "ogretmen-paneli",
       name: "Öğretmen Paneli",
       storeName: "Öğretmen Paneli",
