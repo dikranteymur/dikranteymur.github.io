@@ -228,7 +228,6 @@ window.MDT_CONFIG = {
     {
       slug: "noir-rescue",
       name: "Noir Rescue",
-      altName: "Noir Kurtuluş",
       storeName: "Noir Rescue: Shooter",
       category: "Action game",
       platforms: "iPhone · iPad",
